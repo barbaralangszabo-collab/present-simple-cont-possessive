@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A1 Grammar Practice (Instant Check)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f9;
+        }
+        .container {
+            max-width: 950px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        h2 {
+            color: #5cb85c;
+            border-bottom: 2px solid #5cb85c;
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+        .exercise {
+            display: flex; /* Use flexbox for layout */
+            align-items: center; /* Vertically align items */
+            gap: 10px; /* Space between elements */
+            margin-bottom: 15px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        .exercise-content {
+            flex-grow: 1; /* Allows label and inputs to take available space */
+            display: flex;
+            flex-wrap: wrap; /* Allows inputs to wrap if screen is small */
+            align-items: center;
+        }
+        .exercise label {
+            font-weight: bold;
+            margin-right: 10px;
+            white-space: nowrap; /* Keep label on one line */
+        }
+        input[type="text"], select {
+            padding: 5px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+            max-width: 150px;
+            flex-shrink: 0; /* Prevents inputs from shrinking too much */
+        }
+        .check-single-button {
+            padding: 5px 10px;
+            background-color: #ff9800;
+            color: white;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 14px;
+            white-space: nowrap;
+        }
+        .check-single-button:hover {
+            background-color: #e68900;
+        }
+        .check-all-button {
+            display: block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 18px;
+        }
+        .check-all-button:hover {
+            background-color: #0056b3;
+        }
+        .result {
+            margin-left: 10px;
+            font-weight: bold;
+        }
+        .correct {
+            color: green;
+        }
+        .incorrect {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>📝 A1 Grammar Practice - Instant Feedback Edition 📝</h1>
+    <p>Use the **Check** button next to each question for immediate feedback, or the **Check All** button at the bottom for a summary!</p>
+
+    ---
+
+    <h2>1. The Verb BE (am, is, are)</h2>
+    <form id="be-form">
+        <div class="exercise"><div class="exercise-content"><label>1. I ____ a student.</label><input type="text" id="be1" data-answer="am"></div><button type="button" class="check-single-button" onclick="checkSingle('be1')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>2. He ____ sad.</label><input type="text" id="be2" data-answer="is"></div><button type="button" class="check-single-button" onclick="checkSingle('be2')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>3. They ____ in the park.</label><input type="text" id="be3" data-answer="are"></div><button type="button" class="check-single-button" onclick="checkSingle('be3')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>4. We ____ friends.</label><input type="text" id="be4" data-answer="are"></div><button type="button" class="check-single-button" onclick="checkSingle('be4')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>5. It ____ cold today.</label><input type="text" id="be5" data-answer="is"></div><button type="button" class="check-single-button" onclick="checkSingle('be5')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>6. You ____ right.</label><input type="text" id="be6" data-answer="are"></div><button type="button" class="check-single-button" onclick="checkSingle('be6')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>7. My mother ____ happy.</label><input type="text" id="be7" data-answer="is"></div><button type="button" class="check-single-button" onclick="checkSingle('be7')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>8. The chairs ____ new.</label><input type="text" id="be8" data-answer="are"></div><button type="button" class="check-single-button" onclick="checkSingle('be8')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>9. I ____ not tired.</label><input type="text" id="be9" data-answer="am not"></div><button type="button" class="check-single-button" onclick="checkSingle('be9')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>10. She ____ not tall.</label><input type="text" id="be10" data-answer="is not"></div><button type="button" class="check-single-button" onclick="checkSingle('be10')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>11. We ____ not ready.</label><input type="text" id="be11" data-answer="are not"></div><button type="button" class="check-single-button" onclick="checkSingle('be11')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>12. The dog ____ not small.</label><input type="text" id="be12" data-answer="is not"></div><button type="button" class="check-single-button" onclick="checkSingle('be12')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>13. They ____ not here now.</label><input type="text" id="be13" data-answer="are not"></div><button type="button" class="check-single-button" onclick="checkSingle('be13')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>14. You ____ not wrong.</label><input type="text" id="be14" data-answer="are not"></div><button type="button" class="check-single-button" onclick="checkSingle('be14')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>15. ____ you home?</label><input type="text" id="be15" data-answer="Are"></div><button type="button" class="check-single-button" onclick="checkSingle('be15')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>16. ____ he sick?</label><input type="text" id="be16" data-answer="Is"></div><button type="button" class="check-single-button" onclick="checkSingle('be16')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>17. ____ I smart?</label><input type="text" id="be17" data-answer="Am"></div><button type="button" class="check-single-button" onclick="checkSingle('be17')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>18. ____ the food hot?</label><input type="text" id="be18" data-answer="Is"></div><button type="button" class="check-single-button" onclick="checkSingle('be18')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>19. ____ your parents old?</label><input type="text" id="be19" data-answer="Are"></div><button type="button" class="check-single-button" onclick="checkSingle('be19')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>20. ____ it my turn?</label><input type="text" id="be20" data-answer="Is"></div><button type="button" class="check-single-button" onclick="checkSingle('be20')">Check</button></div>
+    </form>
+    
+    ---
+
+    <h2>2. Present Simple</h2>
+    <form id="ps-form">
+        <div class="exercise"><div class="exercise-content"><label>1. I ____ juice. (drink)</label><input type="text" id="ps1" data-answer="drink"></div><button type="button" class="check-single-button" onclick="checkSingle('ps1')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>2. She ____ a lot. (talk)</label><input type="text" id="ps2" data-answer="talks"></div><button type="button" class="check-single-button" onclick="checkSingle('ps2')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>3. They ____ TV. (watch)</label><input type="text" id="ps3" data-answer="watch"></div><button type="button" class="check-single-button" onclick="checkSingle('ps3')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>4. We ____ the news. (read)</label><input type="text" id="ps4" data-answer="read"></div><button type="button" class="check-single-button" onclick="checkSingle('ps4')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>5. He ____ letters. (write)</label><input type="text" id="ps5" data-answer="writes"></div><button type="button" class="check-single-button" onclick="checkSingle('ps5')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>6. My cat ____ fish. (eat)</label><input type="text" id="ps6" data-answer="eats"></div><button type="button" class="check-single-button" onclick="checkSingle('ps6')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>7. You ____ to help. (want)</label><input type="text" id="ps7" data-answer="want"></div><button type="button" class="check-single-button" onclick="checkSingle('ps7')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>8. It ____ at night. (happen)</label><input type="text" id="ps8" data-answer="happens"></div><button type="button" class="check-single-button" onclick="checkSingle('ps8')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>9. I ____ not ____ the song. (like)</label><input type="text" id="ps9a" data-answer="do not"> <input type="text" id="ps9b" data-answer="like"></div><button type="button" class="check-single-button" onclick="checkMultiple('ps9a', 'ps9b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>10. He ____ not ____ here. (live)</label><input type="text" id="ps10a" data-answer="does not"> <input type="text" id="ps10b" data-answer="live"></div><button type="button" class="check-single-button" onclick="checkMultiple('ps10a', 'ps10b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>11. They ____ not ____ the way. (know)</label><input type="text" id="ps11a" data-answer="do not"> <input type="text" id="ps11b" data-answer="know"></div><button type="button" class="check-single-button" onclick="checkMultiple('ps11a', 'ps11b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>12. The phone ____ not ____. (work)</label><input type="text" id="ps12a" data-answer="does not"> <input type="text" id="ps12b" data-answer="work"></div><button type="button" class="check-single-button" onclick="checkMultiple('ps12a', 'ps12b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>13. She ____ not ____ fast. (run)</label><input type="text" id="ps13a" data-answer="does not"> <input type="text" id="ps13b" data-answer="run"></div><button type="button" class="check-single-button" onclick="checkMultiple('ps13a', 'ps13b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>14. We ____ not ____ TV much. (watch)</label><input type="text" id="ps14a" data-answer="do not"> <input type="text" id="ps14b" data-answer="watch"></div><button type="button" class="check-single-button" onclick="checkMultiple('ps14a', 'ps14b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>15. ____ you ____ to school? (go)</label><input type="text" id="ps15a" data-answer="Do"> <input type="text" id="ps15b" data-answer="go"></div><button type="button" class="check-single-button" onclick="checkMultiple('ps15a', 'ps15b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>16. ____ he ____ a dog? (have)</label><input type="text" id="ps16a" data-answer="Does"> <input type="text" id="ps16b" data-answer="have"></div><button type="button" class="check-single-button" onclick="checkMultiple('ps16a', 'ps16b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>17. ____ they ____ food? (sell)</label><input type="text" id="ps17a" data-answer="Do"> <input type="text" id="ps17b" data-answer="sell"></div><button type="button" class="check-single-button" onclick="checkMultiple('ps17a', 'ps17b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>18. ____ the clock ____ time? (show)</label><input type="text" id="ps18a" data-answer="Does"> <input type="text" id="ps18b" data-answer="show"></div><button type="button" class="check-single-button" onclick="checkMultiple('ps18a', 'ps18b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>19. ____ we ____ a car? (need)</label><input type="text" id="ps19a" data-answer="Do"> <input type="text" id="ps19b" data-answer="need"></div><button type="button" class="check-single-button" onclick="checkMultiple('ps19a', 'ps19b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>20. ____ it ____ much water? (use)</label><input type="text" id="ps20a" data-answer="Does"> <input type="text" id="ps20b" data-answer="use"></div><button type="button" class="check-single-button" onclick="checkMultiple('ps20a', 'ps20b')">Check</button></div>
+    </form>
+
+    ---
+
+    <h2>3. Present Continuous</h2>
+    <form id="pc-form">
+        <div class="exercise"><div class="exercise-content"><label>1. I ____ ____ the door. (open)</label><input type="text" id="pc1a" data-answer="am"> <input type="text" id="pc1b" data-answer="opening"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc1a', 'pc1b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>2. He ____ ____ his bike. (ride)</label><input type="text" id="pc2a" data-answer="is"> <input type="text" id="pc2b" data-answer="riding"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc2a', 'pc2b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>3. They ____ ____ a song. (sing)</label><input type="text" id="pc3a" data-answer="are"> <input type="text" id="pc3b" data-answer="singing"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc3a', 'pc3b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>4. We ____ ____ tea. (drink)</label><input type="text" id="pc4a" data-answer="are"> <input type="text" id="pc4b" data-answer="drinking"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc4a', 'pc4b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>5. She ____ ____ at the picture. (look)</label><input type="text" id="pc5a" data-answer="is"> <input type="text" id="pc5b" data-answer="looking"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc5a', 'pc5b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>6. The sun ____ ____. (shine)</label><input type="text" id="pc6a" data-answer="is"> <input type="text" id="pc6b" data-answer="shining"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc6a', 'pc6b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>7. You ____ ____ loudly. (speak)</label><input type="text" id="pc7a" data-answer="are"> <input type="text" id="pc7b" data-answer="speaking"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc7a', 'pc7b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>8. I ____ ____ a letter. (write)</label><input type="text" id="pc8a" data-answer="am"> <input type="text" id="pc8b" data-answer="writing"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc8a', 'pc8b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>9. He ____ not ____ a book. (read)</label><input type="text" id="pc9a" data-answer="is not"> <input type="text" id="pc9b" data-answer="reading"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc9a', 'pc9b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>10. We ____ not ____ now. (eat)</label><input type="text" id="pc10a" data-answer="are not"> <input type="text" id="pc10b" data-answer="eating"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc10a', 'pc10b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>11. She ____ not ____ music. (listen)</label><input type="text" id="pc11a" data-answer="is not"> <input type="text" id="pc11b" data-answer="listening"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc11a', 'pc11b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>12. The children ____ not ____ outside. (play)</label><input type="text" id="pc12a" data-answer="are not"> <input type="text" id="pc12b" data-answer="playing"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc12a', 'pc12b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>13. I ____ not ____ the door. (close)</label><input type="text" id="pc13a" data-answer="am not"> <input type="text" id="pc13b" data-answer="closing"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc13a', 'pc13b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>14. It ____ not ____. (snow)</label><input type="text" id="pc14a" data-answer="is not"> <input type="text" id="pc14b" data-answer="snowing"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc14a', 'pc14b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>15. ____ you ____? (wait)</label><input type="text" id="pc15a" data-answer="Are"> <input type="text" id="pc15b" data-answer="waiting"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc15a', 'pc15b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>16. ____ the baby ____? (sleep)</label><input type="text" id="pc16a" data-answer="Is"> <input type="text" id="pc16b" data-answer="sleeping"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc16a', 'pc16b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>17. ____ they ____ to the city? (drive)</label><input type="text" id="pc17a" data-answer="Are"> <input type="text" id="pc17b" data-answer="driving"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc17a', 'pc17b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>18. ____ I ____ fast? (walk)</label><input type="text" id="pc18a" data-answer="Am"> <input type="text" id="pc18b" data-answer="walking"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc18a', 'pc18b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>19. ____ it ____ cold? (get)</label><input type="text" id="pc19a" data-answer="Is"> <input type="text" id="pc19b" data-answer="getting"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc19a', 'pc19b')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>20. ____ your friend ____ the dog? (call)</label><input type="text" id="pc20a" data-answer="Is"> <input type="text" id="pc20b" data-answer="calling"></div><button type="button" class="check-single-button" onclick="checkMultiple('pc20a', 'pc20b')">Check</button></div>
+    </form>
+
+    ---
+
+    <h2>4. Possessive Pronouns</h2>
+    <form id="pp-form">
+        <div class="exercise"><div class="exercise-content"><label>1. This is my phone. It is ____.</label><select id="pp1" data-answer="mine"><option value="">Select...</option><option value="mine">mine</option><option value="my">my</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp1')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>2. Is that your bike? Is it ____?</label><select id="pp2" data-answer="yours"><option value="">Select...</option><option value="your">your</option><option value="yours">yours</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp2')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>3. He has his hat. That hat is ____.</label><select id="pp3" data-answer="his"><option value="">Select...</option><option value="his">his</option><option value="him">him</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp3')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>4. She lost her key. This one is ____.</label><select id="pp4" data-answer="hers"><option value="">Select...</option><option value="her">her</option><option value="hers">hers</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp4')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>5. The red ball belongs to us. It is ____.</label><select id="pp5" data-answer="ours"><option value="">Select...</option><option value="our">our</option><option value="ours">ours</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp5')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>6. They live in that house. It is ____.</label><select id="pp6" data-answer="theirs"><option value="">Select...</option><option value="their">their</option><option value="theirs">theirs</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp6')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>7. I don't see my book. Where is ____?</label><select id="pp7" data-answer="mine"><option value="">Select...</option><option value="mine">mine</option><option value="my">my</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp7')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>8. Your shoes are dirty. Clean ____!</label><select id="pp8" data-answer="yours"><option value="">Select...</option><option value="your">your</option><option value="yours">yours</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp8')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>9. This notebook is not for her. It's for him. It's ____.</label><select id="pp9" data-answer="his"><option value="">Select...</option><option value="his">his</option><option value="hers">hers</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp9')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>10. The big desk is not ours. It is ____. (Them)</label><select id="pp10" data-answer="theirs"><option value="">Select...</option><option value="ours">ours</option><option value="theirs">theirs</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp10')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>11. We took our bags. Did you take ____?</label><select id="pp11" data-answer="yours"><option value="">Select...</option><option value="your">your</option><option value="yours">yours</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp11')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>12. I found a coin. Is it ____? (Her)</label><select id="pp12" data-answer="hers"><option value="">Select...</option><option value="her">her</option><option value="hers">hers</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp12')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>13. This food is for us. It is all ____.</label><select id="pp13" data-answer="ours"><option value="">Select...</option><option value="our">our</option><option value="ours">ours</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp13')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>14. My dog is small. ____ is big. (Him)</label><select id="pp14" data-answer="His"><option value="">Select...</option><option value="His">His</option><option value="He">He</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp14')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>15. The blue coat is ____. (Me)</label><select id="pp15" data-answer="mine"><option value="">Select...</option><option value="my">my</option><option value="mine">mine</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp15')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>16. That red chair is ____. (Them)</label><select id="pp16" data-answer="theirs"><option value="">Select...</option><option value="their">their</option><option value="theirs">theirs</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp16')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>17. We cleaned the room. Now the clean room is ____.</label><select id="pp17" data-answer="ours"><option value="">Select...</option><option value="our">our</option><option value="ours">ours</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp17')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>18. I see your book and her book. Which one is ____?</label><select id="pp18" data-answer="hers"><option value="">Select...</option><option value="her">her</option><option value="hers">hers</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp18')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>19. My pen is black. ____ is red. (You)</label><select id="pp19" data-answer="Yours"><option value="">Select...</option><option value="Your">Your</option><option value="Yours">Yours</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp19')">Check</button></div>
+        <div class="exercise"><div class="exercise-content"><label>20. His shirt is green, and ____ is blue. (Her)</label><select id="pp20" data-answer="hers"><option value="">Select...</option><option value="her">her</option><option value="hers">hers</option></select></div><button type="button" class="check-single-button" onclick="checkSingle('pp20')">Check</button></div>
+    </form>
+
+    <button class="check-all-button" onclick="checkAll()">Check All 80 Answers (Summary)</button>
+    <div id="summary" style="margin-top: 20px; font-size: 18px; font-weight: bold;"></div>
+
+</div>
+
+<script>
+    // Global function to check a single input (used for BE and Possessive Pronouns)
+    function checkSingle(id) {
+        const element = document.getElementById(id);
+        if (!element) return;
+        
+        const expected = element.getAttribute('data-answer');
+        checkAnswer(element, expected, true);
+    }
+
+    // Global function to check multiple inputs (used for Present Simple/Continuous with aux + verb)
+    function checkMultiple(id1, id2) {
+        const element1 = document.getElementById(id1);
+        const element2 = document.getElementById(id2);
+        if (!element1 || !element2) return;
+
+        const expected1 = element1.getAttribute('data-answer');
+        const expected2 = element2.getAttribute('data-answer');
+
+        const isCorrect1 = checkAnswer(element1, expected1, false);
+        const isCorrect2 = checkAnswer(element2, expected2, false);
+
+        // Show combined result next to the second element
+        showCombinedResult(element2, isCorrect1 && isCorrect2);
+    }
+
+    // Core logic for checking a single input/select
+    function checkAnswer(element, expected, showResult = true) {
+        let input;
+        if (element.tagName === 'INPUT') {
+            input = element.value.toLowerCase().trim().replace(/['.]/g, ''); 
+            // Simple handling for common contractions (A1 level)
+            if (input === 'im') input = 'i am';
+            if (input === 'hes') input = 'he is';
+            if (input === 'shes') input = 'she is';
+            if (input === 'its') input = 'it is';
+            if (input === 'theyre') input = 'they are';
+            if (input === 'dont') input = 'do not';
+            if (input === 'doesnt') input = 'does not';
+
+        } else if (element.tagName === 'SELECT') {
+            input = element.value.toLowerCase().trim();
+        }
+
+        const normalizedExpected = expected.toLowerCase().trim().replace(/['.]/g, '');
+        const alternatives = [normalizedExpected];
+
+        // Add common contraction alternatives
+        if (normalizedExpected === 'is not') alternatives.push('isn t');
+        if (normalizedExpected === 'are not') alternatives.push('aren t');
+        if (normalizedExpected === 'do not') alternatives.push('don t');
+        if (normalizedExpected === 'does not') alternatives.push('doesn t');
+
+        const isCorrect = alternatives.includes(input);
+
+        if (showResult) {
+             showCombinedResult(element, isCorrect);
+        }
+        return isCorrect;
+    }
+    
+    // Function to display the combined result in the row (only needed for single inputs)
+    function showCombinedResult(element, isCorrect) {
+        // Find the parent exercise div
+        const exerciseDiv = element.closest('.exercise');
+        if (!exerciseDiv) return;
+        
+        let resultSpan = exerciseDiv.querySelector('.feedback-result');
+        if (!resultSpan) {
+            resultSpan = document.createElement('span');
+            resultSpan.classList.add('feedback-result');
+            // Append the result next to the check button
+            exerciseDiv.appendChild(resultSpan);
+        }
+
+        const expected = element.closest('form').querySelectorAll('input, select');
+        let expectedText = [];
+        let firstInput = true;
+        
+        expected.forEach(input => {
+            if (input.id === element.id || (input.id && input.id.startsWith(element.id.slice(0, -1)) && input.id.endsWith('b') && !firstInput) || (input.id === element.id.slice(0, -1) + 'a' && !firstInput)) {
+                 expectedText.push(input.getAttribute('data-answer'));
+                 firstInput = false;
+            }
+        });
+
+        if (isCorrect) {
+            resultSpan.textContent = '✅ Correct';
+            resultSpan.classList.remove('incorrect');
+            resultSpan.classList.add('correct');
+        } else {
+            // Check if there are multiple parts (like do/does + verb)
+            let answerDisplay = expectedText.join(' ');
+            if (answerDisplay.trim() === '') {
+                 // Fallback for single inputs where expectedText logic failed
+                answerDisplay = element.getAttribute('data-answer');
+            }
+            
+            resultSpan.textContent = `❌ Wrong (Answer: ${answerDisplay})`;
+            resultSpan.classList.remove('correct');
+            resultSpan.classList.add('incorrect');
+        }
+    }
+
+
+    // --- Functions for Check All Button (Summary) ---
+    function checkSection(formId, sectionName) {
+        const form = document.getElementById(formId);
+        const inputs = form.querySelectorAll('input, select');
+        let correctCount = 0;
+        let totalCount = 0;
+
+        inputs.forEach(input => {
+            if (input.hasAttribute('data-answer')) {
+                totalCount++;
+                const expectedAnswer = input.getAttribute('data-answer');
+                // The checkAnswer function is used here, but we pass false for showResult
+                if (checkAnswer(input, expectedAnswer, false)) { 
+                    correctCount++;
+                }
+            }
+        });
+
+        return { correct: correctCount, total: totalCount };
+    }
+
+    function checkAll() {
+        const beResults = checkSection('be-form', 'Verb BE');
+        const psResults = checkSection('ps-form', 'Present Simple');
+        const pcResults = checkSection('pc-form', 'Present Continuous');
+        const ppResults = checkSection('pp-form', 'Possessive Pronouns');
+
+        const allResults = [beResults, psResults, pcResults, ppResults];
+        
+        const totalCorrect = allResults.reduce((sum, res) => sum + res.correct, 0);
+        const totalTotal = allResults.reduce((sum, res) => sum + res.total, 0);
+        
+        const summaryDiv = document.getElementById('summary');
+        summaryDiv.innerHTML = `
+            <h2>Results Summary:</h2>
+            <p><strong>Verb BE:</strong> ${beResults.correct} / ${beResults.total}</p>
+            <p><strong>Present Simple:</strong> ${psResults.correct} / ${psResults.total}</p>
+            <p><strong>Present Continuous:</strong> ${pcResults.correct} / ${pcResults.total}</p>
+            <p><strong>Possessive Pronouns:</strong> ${ppResults.correct} / ${ppResults.total}</p>
+            <p style="color: blue;"><strong>GRAND TOTAL:</strong> ${totalCorrect} / ${totalTotal}</p>
+        `;
+    }
+</script>
+
+</body>
+</html>
